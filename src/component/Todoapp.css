@@ -1,0 +1,67 @@
+body{
+ background: linear-gradient(135deg, #1e3c72, #2a5298, #00c9a7);
+  min-height: 100vh; /* full screen height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+.todo-container{
+  position: absolute;
+  transform: translate(-50%,-50%);
+  text-align: center;
+
+}
+
+.input-a input {
+  width: 300px;      /* make it wider */
+  height: 45px;      /* make it taller */
+  font-size: 16px;   /* make text bigger inside */
+  padding: 5px 10px; /* spacing inside the box */
+  border-radius: 8px; /* rounded corners */
+  border: 1px solid #ccc; /* light border */
+}
+.input-a button {
+  height: 45px;
+  margin-left: 7px;
+  padding: 0 25px;
+  background: linear-gradient(135deg, #6a11cb, #2575fc); /* purple → blue gradient */
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s ease-in-out;
+}
+
+.todo-container ul {
+  min-height: 200px;
+  padding: 0px;
+}
+ul li{
+  
+  list-style: none;
+  text-align: left;
+  padding: 15px;
+  background: linear-gradient(135deg, #a18cd1, #fbc2eb, #8fd3f4);
+  margin-bottom: 10px;
+ justify-content: space-between; /* pushes text left, icon right */
+ display: flex;                     /* flex layout */
+  justify-content: space-between;    /* pushes text left & icon right */
+  align-items: center;             
+  
+}
+
+input-a{
+  border-radius: 150px;
+  border: 30px solid purple;
+  width: 100%;
+  margin-bottom: 10px;
+
+}
+ul li i{
+  cursor: pointer;
+}
