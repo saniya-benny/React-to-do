@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/React-to-do/static/css/main.bc171ae8.css",
+    "main.js": "/React-to-do/static/js/main.ab2a3b6c.js",
+    "static/js/453.0a744ffc.chunk.js": "/React-to-do/static/js/453.0a744ffc.chunk.js",
+    "index.html": "/React-to-do/index.html",
+    "main.bc171ae8.css.map": "/React-to-do/static/css/main.bc171ae8.css.map",
+    "main.ab2a3b6c.js.map": "/React-to-do/static/js/main.ab2a3b6c.js.map",
+    "453.0a744ffc.chunk.js.map": "/React-to-do/static/js/453.0a744ffc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bc171ae8.css",
+    "static/js/main.ab2a3b6c.js"
+  ]
+}
